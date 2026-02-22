@@ -1,0 +1,16 @@
+{
+  "name": "amt-der-zukunft",
+  "private": true,
+  "packageManager": "bun@1.3.6",
+  "workspaces": ["apps/*", "packages/*"],
+  "devDependencies": {
+    "only-allow": "^1.2.2",
+    "turbo": "^2"
+  },
+  "scripts": {
+    "preinstall": "only-allow bun",
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "deploy:sprite": "./scripts/deploy-sprite.sh"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "parla-berlin": {
+      "command": "bunx",
+      "args": ["tsx", "apps/mcp-parla/src/index.ts"],
+      "cwd": "/Users/lukas/Projects/amt-der-zukunft"
+    }
+  }
+}
